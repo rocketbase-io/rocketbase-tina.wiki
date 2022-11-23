@@ -1,4 +1,3 @@
-# Icons
 Currently, we use two icon libraries:
 - [phosphor](https://github.com/phosphor-icons/phosphor-react)
 - [simple-icons](https://github.com/icons-pack/react-simple-icons)
